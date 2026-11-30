@@ -1,0 +1,10 @@
+{
+  "description": "Discover CAMLANN REBORN’s full-PvP DAoC world, rules and battle systems, then follow the setup guide to install the client and join the community.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
