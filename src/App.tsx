@@ -154,7 +154,7 @@ export default function App() {
               {label}
             </a>
           ))}
-          <a className="header-cta" href="https://discord.gg/SzjVYeusHj" onClick={() => setMenuOpen(false)}>
+          <a className="header-cta" target="_blank" href="https://discord.gg/SzjVYeusHj" onClick={() => setMenuOpen(false)}>
             DISCORD
           </a>
         </nav>
@@ -314,7 +314,7 @@ export default function App() {
               from the Camlann Reborn community.
             </p>
             {/* Replace this anchor with the official Discord invite when available. */}
-            <a className="button button-primary discord-button" href="https://discord.gg/SzjVYeusHj">
+            <a className="button button-primary discord-button" target="_blank" href="https://discord.gg/SzjVYeusHj">
               JOIN THE CAMLANN REBORN DISCORD
             </a>
             <small>OFFICIAL INVITE LINK COMING SOON</small>
